@@ -1,0 +1,16 @@
+C:\Users\HP\Desktop\kpi\курсова\курсова\bin\Debug\net8.0-windows\курсова.exe
+C:\Users\HP\Desktop\kpi\курсова\курсова\bin\Debug\net8.0-windows\курсова.deps.json
+C:\Users\HP\Desktop\kpi\курсова\курсова\bin\Debug\net8.0-windows\курсова.runtimeconfig.json
+C:\Users\HP\Desktop\kpi\курсова\курсова\bin\Debug\net8.0-windows\курсова.dll
+C:\Users\HP\Desktop\kpi\курсова\курсова\bin\Debug\net8.0-windows\курсова.pdb
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\курсова.Form1.resources
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\курсова.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\курсова.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\курсова.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\курсова.AssemblyInfo.cs
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\курсова.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\курсова.dll
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\refint\курсова.dll
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\курсова.pdb
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\курсова.genruntimeconfig.cache
+C:\Users\HP\Desktop\kpi\курсова\курсова\obj\Debug\net8.0-windows\ref\курсова.dll
